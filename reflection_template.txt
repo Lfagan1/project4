@@ -1,0 +1,17 @@
+PROJECT 4 — Reflection (Template)
+
+a) What is the URL of your assignment?
+   https://yourgithubusername.github.io/project4/index.html  (or ALOFT URL)
+
+b) What issues or challenges did you face completing this project?
+   - e.g., image optimization <100KB, CSS validation tweaks, Pages build issues
+
+c) What software programs did you use to create this project?
+   - e.g., VS Code, GitHub Desktop, TinyPNG, Chrome DevTools
+
+d) Where did you get your images from?
+   - List each image with source URL and credit
+
+e) Validation info (HTML5 + CSS):
+   - HTML Validator result links for index.html, about.html, services.html, gallery.html, contact.html
+   - CSS Validator result link for css/style.css
